@@ -1,122 +1,230 @@
-<h1 align="center">Hola!👋, I'm Yash Gupta</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code+Bold&size=30&pause=1000&color=6f21ff&center=true&vCenter=true&width=500&lines=Turning+ideas+into+code.;Learning+and+growing+daily.;Writing+clean%2C+creative+code.;Solving+problems+with+jugaadu." alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/MERN-Stack-blueviolet?style=for-the-badge&logo=mongodb" alt="MERN Stack" />
-  <img src="https://img.shields.io/badge/Open%20to-Collabs-6f42c1?style=for-the-badge" alt="Open to Collabs" />
-</p>
-
-## 📊 Weekly Coding Stats
-
-<!--START_SECTION:waka-->
-
-```txt
-TypeScript   2 hrs 35 mins   ███████████▓░░░░░░░░░░░░░   46.15 %
-JavaScript   2 hrs 3 mins    █████████░░░░░░░░░░░░░░░░   36.61 %
-Bash         19 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.68 %
-HTML         16 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.87 %
-Other        8 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.52 %
+```
+██╗   ██╗ █████╗ ███████╗██╗  ██╗     ██████╗ ██╗   ██╗██████╗ ████████╗ █████╗ 
+╚██╗ ██╔╝██╔══██╗██╔════╝██║  ██║    ██╔════╝ ██║   ██║██╔══██╗╚══██╔══╝██╔══██╗
+ ╚████╔╝ ███████║███████╗███████║    ██║  ███╗██║   ██║██████╔╝   ██║   ███████║
+  ╚██╔╝  ██╔══██║╚════██║██╔══██║    ██║   ██║██║   ██║██╔═══╝    ██║   ██╔══██║
+   ██║   ██║  ██║███████║██║  ██║    ╚██████╔╝╚██████╔╝██║        ██║   ██║  ██║
+   ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝    ╚═════╝  ╚═════╝ ╚═╝        ╚═╝   ╚═╝  ╚═╝
 ```
 
-<!--END_SECTION:waka-->
+**`Full-Stack Engineer · AI Systems Builder · Shipped to Production`**
 
-> 🕒 Updated daily using [WakaTime](https://wakatime.com) and GitHub Actions  
-> ⌛ Tracks time automatically as you code in VS Code!
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=6366F1&center=true&vCenter=true&width=600&lines=Building+systems+that+scale.;Schema+to+deployment%2C+solo.;AI+as+a+force+multiplier.;Not+just+code.+Products.)](https://git.io/typing-svg)
 
-# 💫 About Me:
-Resourceful B.Tech Computer Science student with a builder's mindset and a "jugaadu" approach to
-problem-solving. Passionate about turning ideas into outcomes, I thrive on learning, adapting, and finding smart ways to overcome challenges and get things done 🧿 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yash-gupta-code007) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/yash_gupta_007_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yash.gupta11.7.2004@gmail.com) 
-
-## 💻 Tech Stack:
-
-### 🧑‍💻 Languages
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white)
+</div>
 
 ---
 
-### 🎨 Frontend
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat-square&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-0EA5E9?style=flat-square&logo=tailwindcss&logoColor=white)
-![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=flat-square&logo=daisyui&logoColor=white)
-![Material UI](https://img.shields.io/badge/MUI-%230081CB.svg?style=flat-square&logo=mui&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat-square&logo=zustand&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-![Lucide React](https://img.shields.io/badge/Lucide-000000.svg?style=flat-square&logo=lucide&logoColor=white)
+## 🌐 `> portfolio`
+
+<div align="center">
+
+### ✦ [yashships.live](https://yashships.live) ✦
+**The central hub — projects, case studies, and everything shipped.**
+
+[![Portfolio](https://img.shields.io/badge/yashships.live-Visit_Portfolio-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://yashships.live)
+
+</div>
 
 ---
-
-### 🛠️ Backend
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB)
-![JWT](https://img.shields.io/badge/JWT-black?style=flat-square&logo=JSON%20web%20tokens)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=flat-square&logo=socket.io&badgeColor=010101)
-![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=flat-square&logo=nodemon&logoColor=%BBDEAD)
-![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=flat-square&logo=ejs&logoColor=black)
-![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=flat-square&logo=nuxt.js&logoColor=#00DC82)
-![Clerk.js](https://img.shields.io/badge/Clerk.js-3B49DF?style=flat-square&logo=clerk&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini%20API-black?style=flat-square&logo=google&logoColor=white)
-![Piston API](https://img.shields.io/badge/Piston%20API-444444?style=flat-square&logo=api&logoColor=white)
-
----
-
-### 🗄️ Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Convex](https://img.shields.io/badge/Convex-2A2A2A?style=flat-square&logo=convex&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat-square&logo=firebase)
-
----
-
-### ⚙️ Tools & Platforms
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat-square&logo=render&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat-square&logo=npm&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
-![Lemon Squeezy](https://img.shields.io/badge/Lemon%20Squeezy-ffda79?style=flat-square&logoColor=black)
-
----
-
-### 🎨 Design & Productivity
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white)
-![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=flat-square&logo=Adobe%20Premiere%20Pro&logoColor=white)
-
-
-## 📊 GitHub Stats:
 
 <table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats-mu-gold-18.vercel.app/api?username=YASHGUPTA-007&theme=aura&hide_border=false&include_all_commits=true&count_private=true&include_orgs=true" />
-    </td>
-    <td>
-      <img src="https://nirzak-streak-stats.vercel.app/?user=YASHGUPTA-007&theme=aura&hide_border=false" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://github-readme-stats-mu-gold-18.vercel.app/api/top-langs/?username=YASHGUPTA-007&theme=aura&hide_border=false&layout=compact" />
-    </td>
-  </tr>
+<tr>
+<td width="55%" valign="top">
+
+## `> whoami`
+
+```ts
+const yash = {
+  role:       "Full Stack Developer @ Botmartz IT",
+  education:  "B.Tech CS · ITM University, Gwalior",
+  cgpa:       7.5,  // current SGPA: 8.57 ↑
+  stack:      ["Next.js", "TypeScript", "Node.js",
+               "PostgreSQL", "LangChain", "Firebase"],
+  cloud:      ["AWS EC2", "IAM", "Vercel", "Docker"],
+  ai_tools:   ["Claude Code (power user)", "GitHub Copilot"],
+  building:   "KairoX — AI-powered career OS",
+  mantra:     "Schema to deployment. Solo. Fast.",
+} as const;
+```
+
+</td>
+<td width="45%" valign="top">
+
+## `> stats`
+
+<img src="https://github-readme-stats-mu-gold-18.vercel.app/api?username=YASHGUPTA-007&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github&custom_title=GitHub+Activity" width="100%" />
+
+<img src="https://nirzak-streak-stats.vercel.app/?user=YASHGUPTA-007&theme=tokyonight&hide_border=true" width="100%" />
+
+</td>
+</tr>
 </table>
 
+---
+
+## `> flagship_projects`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 [KairoX](https://kairox.in) — AI Career OS
+`Next.js 16 PWA · Chrome MV3 · TypeScript · LangChain · Groq · pgvector`
+
+> Monetized career ecosystem. One-click resume generation, AI autofill, ATS optimization, automated HR outreach.
+
+- **5-stage async RAG pipeline** — Gemini 3072-dim embeddings + pgvector cosine search → Groq LLM → SSE streaming
+- **Chrome Extension (MV3)** — injects into job portals, autofills in one click, live application tracker
+- **Inngest cron workers** — fan-out to Tavily API, real-time semantic job matching against vectorized resume
+- **Gmail API outreach engine** — bulk multipart MIME campaigns with dynamic Puppeteer-rendered PDF attachments
+- **Stripe + idempotent webhooks** — production-grade payment infra with zero double-charge risk
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ [IIFFCA](https://iiffca.org) — Film Federation Platform
+`Next.js 15 · Firebase Auth · Firestore · GSAP · Framer Motion`
+
+> Centralized platform for India's film federation — registrations, jury workflows, admin operations.
+
+- **13 admin modules, 18 API routes** — complete institutional workflow digitization
+- **Dual-layer RBAC** — Firebase Auth + Firestore Security Rules, server-side write validation
+- **Email OTP lifecycle** — Nodemailer + Firebase Admin, TTL-enforced tokens, state-change automation
+- **Media delivery** — Cloudinary + GSAP parallax + Framer Motion for a flagship-grade UI
 
 ---
-[![](https://visitcount.itsvg.in/api?id=YASHGUPTA-007&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🌐 [Ocwis](https://ocwis.in) — Media & Jobs Platform
+`Next.js 13 · TipTap · Firebase · Shadcn · Framer Motion`
+
+> Full-stack media + job portal. **95 Performance · 100 SEO** Lighthouse scores.
+
+- **22 routes, 12 APIs** — SSR + Vercel Edge Runtime for dynamic OG image generation
+- **Custom CMS** — TipTap editor, Firebase, draft-to-publish lifecycle across 11 Firestore collections
+- **Real-time job portal** — RBAC with Firebase custom claims + Firestore listeners
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏛️ [The Capital P Lab](https://thecapitalplab.com) — Research Platform
+`Next.js 16 · React 19 · Firestore · TipTap v3 · Tailwind CSS v4`
+
+> Public research publishing platform. **100/100 Lighthouse** across all metrics.
+
+- **SSR + 1-hour ISR** across 7 dynamic routes — full public indexation
+- **Real-time dashboard** — Firestore `onSnapshot`, live CRUD, bulk CSV export across 8 collections
+- **9 IP-rate-limited API endpoints** — custom TipTap v3 editor with Cloudinary Admin API
+
+</td>
+<td width="50%" valign="top">
+
+### 🦅 [Eagle X](https://eaglex.in) — Creative Agency
+`Next.js · GSAP · Framer Motion · Lenis · Tailwind CSS`
+
+> Founded a digital creative agency. Engineered the flagship platform myself.
+
+- **Awwwards-grade brutalist UI** — strict Swiss-grid, editorial layouts
+- **Lenis smooth scroll** + GSAP scroll-triggered animations throughout
+- **Client acquisition platform** for the 2026 launch initiative
+
+</td>
+</tr>
+</table>
+
+---
+
+## `> tech_stack`
+
+<div align="center">
+
+### Languages
+![TypeScript](https://img.shields.io/badge/TypeScript-1a1a2e?style=flat-square&logo=typescript&logoColor=6366f1)
+![JavaScript](https://img.shields.io/badge/JavaScript-1a1a2e?style=flat-square&logo=javascript&logoColor=f7df1e)
+![C++](https://img.shields.io/badge/C++-1a1a2e?style=flat-square&logo=cplusplus&logoColor=6366f1)
+
+### Frontend
+![Next.js](https://img.shields.io/badge/Next.js-1a1a2e?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-1a1a2e?style=flat-square&logo=react&logoColor=61dafb)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-1a1a2e?style=flat-square&logo=tailwindcss&logoColor=06b6d4)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-1a1a2e?style=flat-square&logo=framer&logoColor=6366f1)
+![GSAP](https://img.shields.io/badge/GSAP-1a1a2e?style=flat-square&logo=greensock&logoColor=88ce02)
+![Three.js](https://img.shields.io/badge/Three.js-1a1a2e?style=flat-square&logo=three.js&logoColor=white)
+
+### Backend
+![Node.js](https://img.shields.io/badge/Node.js-1a1a2e?style=flat-square&logo=node.js&logoColor=6da55f)
+![Express](https://img.shields.io/badge/Express-1a1a2e?style=flat-square&logo=express&logoColor=white)
+![Puppeteer](https://img.shields.io/badge/Puppeteer-1a1a2e?style=flat-square&logo=puppeteer&logoColor=6366f1)
+![Socket.io](https://img.shields.io/badge/Socket.io-1a1a2e?style=flat-square&logo=socket.io&logoColor=white)
+
+### Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1a2e?style=flat-square&logo=postgresql&logoColor=6366f1)
+![MongoDB](https://img.shields.io/badge/MongoDB-1a1a2e?style=flat-square&logo=mongodb&logoColor=4ea94b)
+![Firebase](https://img.shields.io/badge/Firebase-1a1a2e?style=flat-square&logo=firebase&logoColor=f59e0b)
+![Supabase](https://img.shields.io/badge/Supabase-1a1a2e?style=flat-square&logo=supabase&logoColor=3ecf8e)
+
+### ☁️ Cloud & DevOps
+![AWS](https://img.shields.io/badge/AWS-1a1a2e?style=flat-square&logo=amazonwebservices&logoColor=ff9900)
+![EC2](https://img.shields.io/badge/EC2-1a1a2e?style=flat-square&logo=amazonec2&logoColor=ff9900)
+![IAM](https://img.shields.io/badge/IAM-1a1a2e?style=flat-square&logo=amazonaws&logoColor=ff9900)
+![Docker](https://img.shields.io/badge/Docker-1a1a2e?style=flat-square&logo=docker&logoColor=0db7ed)
+![Vercel](https://img.shields.io/badge/Vercel-1a1a2e?style=flat-square&logo=vercel&logoColor=white)
+
+### AI & Integrations
+![LangChain](https://img.shields.io/badge/LangChain-1a1a2e?style=flat-square&logo=langchain&logoColor=6366f1)
+![Gemini](https://img.shields.io/badge/Gemini_API-1a1a2e?style=flat-square&logo=google&logoColor=4285f4)
+![Stripe](https://img.shields.io/badge/Stripe-1a1a2e?style=flat-square&logo=stripe&logoColor=6772e5)
+
+</div>
+
+---
+
+## `> weekly_activity`
+
+<!--START_SECTION:waka-->
+```txt
+TypeScript   2 hrs 35 mins   ███████████▓░░░░░░░░░░░░░   46.15%
+JavaScript   2 hrs 3 mins    █████████░░░░░░░░░░░░░░░░   36.61%
+Bash         19 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.68%
+HTML         16 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.87%
+Other        8 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.52%
+```
+<!--END_SECTION:waka-->
+
+<div align="center">
+<img src="https://github-readme-stats-mu-gold-18.vercel.app/api/top-langs/?username=YASHGUPTA-007&theme=tokyonight&hide_border=true&layout=compact&custom_title=Languages+by+Repo+Volume" width="45%" />
+</div>
+
+---
+
+## `> connect`
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/yashships.live-1a1a2e?style=for-the-badge&logo=vercel&logoColor=6366f1&label=⭐+portfolio)](https://yashships.live)
+[![Agency](https://img.shields.io/badge/eaglex.in-1a1a2e?style=for-the-badge&logo=vercel&logoColor=6366f1&label=agency)](https://eaglex.in)
+[![KairoX](https://img.shields.io/badge/kairox.in-1a1a2e?style=for-the-badge&logo=vercel&logoColor=6366f1&label=product)](https://kairox.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1a2e?style=for-the-badge&logo=linkedin&logoColor=0077b5)](https://linkedin.com/in/yash-gupta-code007)
+[![X](https://img.shields.io/badge/@yash_gupta_007_-1a1a2e?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yash_gupta_007_)
+[![Email](https://img.shields.io/badge/Email-1a1a2e?style=for-the-badge&logo=gmail&logoColor=ea4335)](mailto:yash.gupta11.7.2004@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+```
+[ 20+ client projects shipped · 100/100 Lighthouse on prod · Full-stack solo · AI-native · AWS · EC2 · IAM ]
+```
+
+<sub>Last active: probably right now. Open to collabs on products worth building.</sub>
+
+</div>
