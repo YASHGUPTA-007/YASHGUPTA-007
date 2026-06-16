@@ -85,7 +85,7 @@ const yash = {
 </td>
 <td width="50%" valign="top">
 
-### ⚡ [IIFFCA](https://iiffca.org) — Film Federation Platform
+### ⚡ [IIFFCA](https://www.iiffca.com/) — Film Federation Platform
 `Next.js 15 · Firebase Auth · Firestore · GSAP · Framer Motion`
 
 > Centralized platform for India's film federation — registrations, jury workflows, admin operations.
@@ -97,7 +97,7 @@ const yash = {
 
 ---
 
-### 🌐 [Ocwis](https://ocwis.in) — Media & Jobs Platform
+### 🌐 [Ocwis](https://www.ocwis.com/) — Media & Jobs Platform
 `Next.js 13 · TipTap · Firebase · Shadcn · Framer Motion`
 
 > Full-stack media + job portal. **95 Performance · 100 SEO** Lighthouse scores.
@@ -114,7 +114,7 @@ const yash = {
 <tr>
 <td width="50%" valign="top">
 
-### 🏛️ [The Capital P Lab](https://thecapitalplab.com) — Research Platform
+### 🏛️ [The Capital P Lab](https://www.capitalp.org/) — Research Platform
 `Next.js 16 · React 19 · Firestore · TipTap v3 · Tailwind CSS v4`
 
 > Public research publishing platform. **100/100 Lighthouse** across all metrics.
@@ -126,7 +126,7 @@ const yash = {
 </td>
 <td width="50%" valign="top">
 
-### 🦅 [Eagle X](https://eaglex.in) — Creative Agency
+### 🦅 [Eagle X](https://eagle-x.in) — Creative Agency
 `Next.js · GSAP · Framer Motion · Lenis · Tailwind CSS`
 
 > Founded a digital creative agency. Engineered the flagship platform myself.
