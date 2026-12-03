@@ -11,7 +11,10 @@
 
 **`SDE @ Perit.ai · Full-Stack Engineer · AI Systems Builder · Shipped to Production`**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=6366F1&center=true&vCenter=true&width=600&lines=Building+systems+that+scale.;Schema+to+deployment%2C+solo.;AI+as+a+force+multiplier.;Not+just+code.+Products.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=6366F1&center=true&vCenter=true&width=700&lines=Building+systems+that+scale.;Schema+to+deployment%2C+solo.;AI+as+a+force+multiplier%2C+never+a+crutch.;Not+just+code.+Products.;2+months+into+Perit.ai+%E2%80%94+still+shipping.)](https://git.io/typing-svg)
+
+![Profile Views](https://komarev.com/ghpvc/?username=YASHGUPTA-007&color=6366f1&style=flat-square&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/YASHGUPTA-007?color=6366f1&style=flat-square&label=FOLLOWERS)
 
 </div>
 
@@ -39,13 +42,15 @@
 ```ts
 const yash = {
   role:       "SDE @ Perit.ai",
-  experience: "2 months in · ex Full Stack Dev @ Botmartz IT",
+  tenure:     "2 months in · ramped, shipping to prod",
+  prior:      "Full Stack Dev Intern @ Botmartz AI Solutions (1 yr)",
   education:  "B.Tech CS · ITM University, Gwalior",
   cgpa:       7.5,  // current SGPA: 8.57 ↑
   stack:      ["Next.js", "TypeScript", "Node.js",
                "PostgreSQL", "LangChain", "Firebase"],
   cloud:      ["AWS EC2", "IAM", "Vercel", "Docker"],
-  ai_tools:   ["Claude Code (power user)", "GitHub Copilot"],
+  ai_tools:   ["Claude Code (power user)", "Cursor",
+               "Antigravity", "GitHub Copilot"],
   building:   "KairoX — AI-powered career OS",
   mantra:     "Schema to deployment. Solo. Fast.",
 } as const;
@@ -63,6 +68,27 @@ const yash = {
 </td>
 </tr>
 </table>
+
+---
+
+## `> career_timeline`
+
+```
+2026 ────────────────────────────────────────────────────────▶ NOW
+ │
+ ├─ Oct  ▸ Joined Perit.ai as SDE — ramping on new codebase/stack
+ │         Currently 2 months in · adapting fast, shipping early wins
+ │
+ ├─ Aug  ▸ Wrapped 1-year internship @ Botmartz AI Solutions
+ │         20+ client projects · 95%+ client satisfaction
+ │
+ ├─ 2025 ▸ Forward-deployed engineering @ Botmartz AI Solutions
+ │         Direct US client ownership · solo midnight deployment calls
+ │
+ └─ 2026 ▸ B.Tech CS Graduate — ITM University, Gwalior (SGPA 8.57 ↑)
+```
+
+<sub>Currently: ramping at **Perit.ai**, shipping first production changes, learning the stack at full speed — same "treat it as Tuesday" grit from day one.</sub>
 
 ---
 
@@ -109,9 +135,6 @@ const yash = {
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td width="50%" valign="top">
 
@@ -138,7 +161,55 @@ const yash = {
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💸 KharchaBol — AI Expense Ledger
+`Next.js 16 · React 19 · Supabase · LangChain · Firebase · Zustand`
+
+> AI conversational expense-logging — text/voice in, structured transactions out.
+
+- **LangChain + Zod parser** — extracts structured transactions from raw text/voice input, with correction history injected into prompts to boost accuracy over time
+- **Privacy-first BYOD/BYOK** — zero-knowledge ledger using Firebase Auth + AES-256 encryption, data routed directly to user-owned Supabase, no central persistence
+- **On-device OCR + instant search** — Tesseract.js receipt scanning + Fuse.js typo-tolerant search + BroadcastChannel API for zero-latency multi-tab sync
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 Botmartz Academy — LMS
+`Next.js 16 · Tailwind CSS 4 · AWS EC2 · Docker · Redis · Razorpay · GitHub Actions`
+
+> Full-stack LMS for a training academy — onboarding, courses, payments, live community.
+
+- **Self-hosted on AWS EC2** with PostgreSQL + a **GitHub Actions CI/CD pipeline** gating every push with ESLint/Playwright, auto-deploying versioned Docker images from GHCR via SSH
+- **Razorpay-gated onboarding** — conditional branching, strict Zod validation, atomic multi-state enrollment machine
+
+</td>
+</tr>
 </table>
+
+---
+
+## `> impact_in_numbers`
+
+<div align="center">
+
+| 🚀 Shipped | 🤝 Client Trust | ⚡ Perf | 🧠 Current Role |
+|:---:|:---:|:---:|:---:|
+| **20+** client projects | **95%+** satisfaction | **100/100** Lighthouse (multiple) | **SDE @ Perit.ai** |
+| Solo, full-stack, prod-grade | Direct US client ownership | SSR + Edge + ISR mastery | **2 months** in, ramping fast |
+
+</div>
+
+---
+
+## `> how_i_solve_problems`
+
+> **The AWS EC2 / Docker Subnet PostgreSQL Outage (P1010)**
+> Production DB access denied in Docker on EC2, worked fine locally. Verified every layer from the host — nothing. Pivoted to testing from *inside* the container, found the real culprit: a `docker system prune` silently rebuilt the internal subnet, falling outside `pg_hba.conf`'s trusted range. Fixed it, then preventatively whitelisted common private subnets so it couldn't recur.
+> **Lesson:** never trust the AI's first diagnosis blindly — verify from the actual vantage point where the failure occurs.
+
+<sub>More deep-dives (SSL cert failures under live client pressure, etc.) → [`YASH_COLLECTIVE_KNOWLEDGE.md`](./YASH_COLLECTIVE_KNOWLEDGE.md)</sub>
 
 ---
 
@@ -177,11 +248,27 @@ const yash = {
 ![IAM](https://img.shields.io/badge/IAM-1a1a2e?style=flat-square&logo=amazonaws&logoColor=ff9900)
 ![Docker](https://img.shields.io/badge/Docker-1a1a2e?style=flat-square&logo=docker&logoColor=0db7ed)
 ![Vercel](https://img.shields.io/badge/Vercel-1a1a2e?style=flat-square&logo=vercel&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1a1a2e?style=flat-square&logo=githubactions&logoColor=2088ff)
 
 ### AI & Integrations
 ![LangChain](https://img.shields.io/badge/LangChain-1a1a2e?style=flat-square&logo=langchain&logoColor=6366f1)
 ![Gemini](https://img.shields.io/badge/Gemini_API-1a1a2e?style=flat-square&logo=google&logoColor=4285f4)
 ![Stripe](https://img.shields.io/badge/Stripe-1a1a2e?style=flat-square&logo=stripe&logoColor=6772e5)
+
+### AI-Native Dev Tools
+![Claude](https://img.shields.io/badge/Claude_Code-1a1a2e?style=flat-square&logo=anthropic&logoColor=d4a27f)
+![Cursor](https://img.shields.io/badge/Cursor-1a1a2e?style=flat-square&logo=cursor&logoColor=ffffff)
+![Copilot](https://img.shields.io/badge/GitHub_Copilot-1a1a2e?style=flat-square&logo=githubcopilot&logoColor=ffffff)
+
+</div>
+
+---
+
+## `> trophies`
+
+<div align="center">
+
+![trophy](https://github-profile-trophy.vercel.app/?username=YASHGUPTA-007&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8)
 
 </div>
 
@@ -205,6 +292,15 @@ Other        8 mins          ▓░░░░░░░░░░░░░░░░
 
 ---
 
+## `> beyond_the_code`
+
+- 🎬 **Cinematography & video editing** — cinematic Instagram content that directly sharpens frontend design intuition (motion, hierarchy, pacing).
+- 🤖 **AI as a force multiplier, not a crutch** — uses Claude/Gemini to move fast, but actively interrogates AI output instead of trusting it blindly.
+- 😏 **Sarcastic & playful energy** — brings fun chaos to the team that balances the intensity of shipping fast.
+- 🧩 **"Treat it as Tuesday"** — new stack, new client, new codebase at Perit.ai? No excuses, just grind until it clicks.
+
+---
+
 ## `> connect`
 
 <div align="center">
@@ -223,7 +319,7 @@ Other        8 mins          ▓░░░░░░░░░░░░░░░░
 <div align="center">
 
 ```
-[ 20+ client projects shipped · 100/100 Lighthouse on prod · Full-stack solo · AI-native · AWS · EC2 · IAM ]
+[ SDE @ Perit.ai · 20+ client projects shipped · 100/100 Lighthouse on prod · AI-native · AWS · EC2 · IAM ]
 ```
 
 <sub>Last active: probably right now. Open to collabs on products worth building.</sub>
