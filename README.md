@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,35:7928CA,70:2AF598,100:00C9FF&height=190&section=header&text=YASH%20GUPTA&fontSize=58&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=SDE%20@%20Perit.ai%20%E2%80%A2%20Full-Stack%20Engineer%20%E2%80%A2%20AI%20Systems%20Builder&descAlignY=56&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:064E3B,70:0F766E,100:00FF94&height=190&section=header&text=YASH%20GUPTA&fontSize=58&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=SDE%20@%20Perit.ai%20%E2%80%A2%20Full-Stack%20Engineer%20%E2%80%A2%20AI%20Systems%20Builder&descAlignY=56&descSize=18" width="100%"/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="4"/>
 
@@ -11,17 +11,17 @@
 &nbsp;•&nbsp; <code>2 months in</code>
 </p>
 
-<img src="https://img.shields.io/badge/STATUS-ACTIVELY_SHIPPING-FF0080?style=for-the-badge&labelColor=0D0D0D"/>
-<img src="https://img.shields.io/badge/TENURE-2_MONTHS-2AF598?style=for-the-badge&labelColor=0D0D0D"/>
-<img src="https://img.shields.io/badge/MODE-AI%20FORCE%20MULTIPLIER-00C9FF?style=for-the-badge&labelColor=0D0D0D"/>
+<img src="https://img.shields.io/badge/STATUS-ACTIVELY_SHIPPING-00FF94?style=for-the-badge&labelColor=0D0D0D"/>
+<img src="https://img.shields.io/badge/TENURE-2_MONTHS-00D9FF?style=for-the-badge&labelColor=0D0D0D"/>
+<img src="https://img.shields.io/badge/MODE-AI%20FORCE%20MULTIPLIER-FFB800?style=for-the-badge&labelColor=0D0D0D"/>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=FF0080&center=true&vCenter=true&random=false&width=750&height=40&lines=Building+systems+that+scale.;Schema+to+deployment+%E2%80%94+solo%2C+fast.;AI+as+a+force+multiplier%2C+never+a+crutch.;Not+just+code.+Products.;2+months+into+Perit.ai+%E2%80%94+still+shipping+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=00FF94&center=true&vCenter=true&random=false&width=750&height=40&lines=Building+systems+that+scale.;Schema+to+deployment+%E2%80%94+solo%2C+fast.;AI+as+a+force+multiplier%2C+never+a+crutch.;Not+just+code.+Products.;2+months+into+Perit.ai+%E2%80%94+still+shipping+%F0%9F%9A%80)](https://git.io/typing-svg)
 
-<img src="https://komarev.com/ghpvc/?username=YASHGUPTA-007&style=for-the-badge&color=ff0080&label=PROFILE+VIEWS&labelColor=0D0D0D"/>
-<img src="https://img.shields.io/github/followers/YASHGUPTA-007?style=for-the-badge&color=2af598&label=FOLLOWERS&labelColor=0D0D0D"/>
-<img src="https://img.shields.io/github/stars/YASHGUPTA-007?style=for-the-badge&color=00c9ff&label=STARS&labelColor=0D0D0D"/>
+<img src="https://komarev.com/ghpvc/?username=YASHGUPTA-007&style=for-the-badge&color=00ff94&label=PROFILE+VIEWS&labelColor=0D0D0D"/>
+<img src="https://img.shields.io/github/followers/YASHGUPTA-007?style=for-the-badge&color=00d9ff&label=FOLLOWERS&labelColor=0D0D0D"/>
+<img src="https://img.shields.io/github/stars/YASHGUPTA-007?style=for-the-badge&color=ffb800&label=STARS&labelColor=0D0D0D"/>
 
 </div>
 
@@ -30,7 +30,7 @@
 <div align="center">
 
 ### ✦ [yashships.live](https://yashships.live) — the central hub ✦
-[![Portfolio](https://img.shields.io/badge/VISIT_PORTFOLIO-yashships.live-FF0080?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D0D0D)](https://yashships.live)
+[![Portfolio](https://img.shields.io/badge/VISIT_PORTFOLIO-yashships.live-00FF94?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0D0D0D)](https://yashships.live)
 
 </div>
 
@@ -64,16 +64,16 @@ const yash = {
 
 ### 📊 `stats`
 
-<img src="https://github-readme-stats-mu-gold-18.vercel.app/api?username=YASHGUPTA-007&theme=radical&hide_border=true&bg_color=0D0D0D&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github&custom_title=GitHub+Activity" width="100%" />
+<img src="https://github-readme-stats-mu-gold-18.vercel.app/api?username=YASHGUPTA-007&theme=chartreuse-dark&hide_border=true&bg_color=0D0D0D&title_color=00FF94&icon_color=00D9FF&text_color=c9d1d9&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github&custom_title=GitHub+Activity" width="100%" />
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=YASHGUPTA-007&theme=radical&hide_border=true&background=0D0D0D" width="100%" />
+<img src="https://nirzak-streak-stats.vercel.app/?user=YASHGUPTA-007&theme=dark&hide_border=true&background=0D0D0D&ring=00FF94&fire=00D9FF&currStreakLabel=00FF94" width="100%" />
 
 </td>
 </tr>
 </table>
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YASHGUPTA-007&theme=react-dark&bg_color=0D0D0D&color=FF0080&line=00C9FF&point=2AF598&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YASHGUPTA-007&theme=react-dark&bg_color=0D0D0D&color=00D9FF&line=00FF94&point=FFB800&hide_border=true" width="100%"/>
 </div>
 
 ---
@@ -261,7 +261,7 @@ yash@career:~$ whoami --current
 
 <div align="center">
 
-![trophy](https://github-profile-trophy.vercel.app/?username=YASHGUPTA-007&theme=radical&no-frame=true&no-bg=true&row=1&column=7&margin-w=8)
+![trophy](https://github-profile-trophy.vercel.app/?username=YASHGUPTA-007&theme=chartreuse-dark&no-frame=true&no-bg=true&row=1&column=7&margin-w=8)
 
 </div>
 
@@ -280,7 +280,7 @@ Other        8 mins          ▓░░░░░░░░░░░░░░░░
 <!--END_SECTION:waka-->
 
 <div align="center">
-<img src="https://github-readme-stats-mu-gold-18.vercel.app/api/top-langs/?username=YASHGUPTA-007&theme=radical&hide_border=true&bg_color=0D0D0D&layout=compact&custom_title=Languages+by+Repo+Volume" width="45%" />
+<img src="https://github-readme-stats-mu-gold-18.vercel.app/api/top-langs/?username=YASHGUPTA-007&theme=chartreuse-dark&hide_border=true&bg_color=0D0D0D&title_color=00FF94&layout=compact&custom_title=Languages+by+Repo+Volume" width="45%" />
 </div>
 
 ---
@@ -298,16 +298,16 @@ Other        8 mins          ▓░░░░░░░░░░░░░░░░
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/⭐_PORTFOLIO-yashships.live-FF0080?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D0D0D)](https://yashships.live)
-[![Agency](https://img.shields.io/badge/AGENCY-eaglex.in-7928CA?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D0D0D)](https://eaglex.in)
-[![KairoX](https://img.shields.io/badge/PRODUCT-kairox.in-2AF598?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D0D0D)](https://kairox.in)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=00C9FF&labelColor=0D0D0D)](https://linkedin.com/in/yash-gupta-code007)
+[![Portfolio](https://img.shields.io/badge/⭐_PORTFOLIO-yashships.live-00FF94?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0D0D0D)](https://yashships.live)
+[![Agency](https://img.shields.io/badge/AGENCY-eaglex.in-00D9FF?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0D0D0D)](https://eaglex.in)
+[![KairoX](https://img.shields.io/badge/PRODUCT-kairox.in-FFB800?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0D0D0D)](https://kairox.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=00D9FF&labelColor=0D0D0D)](https://linkedin.com/in/yash-gupta-code007)
 [![X](https://img.shields.io/badge/@yash_gupta_007_-0D0D0D?style=for-the-badge&logo=x&logoColor=white&labelColor=0D0D0D)](https://x.com/yash_gupta_007_)
-[![Email](https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=FF0080&labelColor=0D0D0D)](mailto:yash.gupta11.7.2004@gmail.com)
+[![Email](https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=00FF94&labelColor=0D0D0D)](mailto:yash.gupta11.7.2004@gmail.com)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,35:2AF598,70:7928CA,100:FF0080&height=120&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF94,35:0F766E,70:064E3B,100:000000&height=120&section=footer&animation=fadeIn" width="100%"/>
 
 <div align="center">
 <sub><b>SDE @ Perit.ai</b> · 20+ client projects shipped · 100/100 Lighthouse on prod · AI-native · AWS · EC2 · IAM</sub>
