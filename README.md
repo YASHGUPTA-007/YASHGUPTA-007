@@ -154,17 +154,6 @@ yash@career:~$ whoami --current
 - **Email OTP lifecycle** — Nodemailer + Firebase Admin, TTL-enforced tokens, state-change automation
 - **Media delivery** — Cloudinary + GSAP parallax + Framer Motion for a flagship-grade UI
 
----
-
-### 🌐 [Ocwis](https://www.ocwis.com/) — Media & Jobs Platform
-`Next.js 13 · TipTap · Firebase · Shadcn · Framer Motion`
-
-> Full-stack media + job portal. **95 Performance · 100 SEO** Lighthouse scores.
-
-- **22 routes, 12 APIs** — SSR + Vercel Edge Runtime for dynamic OG image generation
-- **Custom CMS** — TipTap editor, Firebase, draft-to-publish lifecycle across 11 Firestore collections
-- **Real-time job portal** — RBAC with Firebase custom claims + Firestore listeners
-
 </td>
 </tr>
 <tr>
