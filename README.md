@@ -1,20 +1,33 @@
 <div align="center">
 
-```
-██╗   ██╗ █████╗ ███████╗██╗  ██╗     ██████╗ ██╗   ██╗██████╗ ████████╗ █████╗ 
-╚██╗ ██╔╝██╔══██╗██╔════╝██║  ██║    ██╔════╝ ██║   ██║██╔══██╗╚══██╔══╝██╔══██╗
- ╚████╔╝ ███████║███████╗███████║    ██║  ███╗██║   ██║██████╔╝   ██║   ███████║
-  ╚██╔╝  ██╔══██║╚════██║██╔══██║    ██║   ██║██║   ██║██╔═══╝    ██║   ██╔══██║
-   ██║   ██║  ██║███████║██║  ██║    ╚██████╔╝╚██████╔╝██║        ██║   ██║  ██║
-   ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝    ╚═════╝  ╚═════╝ ╚═╝        ╚═╝   ╚═╝  ╚═╝
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:6366F1&height=180&section=header&text=YASH%20GUPTA&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=SDE%20@%20Perit.ai%20%C2%B7%20Full-Stack%20Engineer%20%C2%B7%20AI%20Systems%20Builder&descAlignY=58&descSize=18" width="100%"/>
 
-**`SDE @ Perit.ai · Full-Stack Engineer · AI Systems Builder · Shipped to Production`**
+<br/>
+
+<table>
+<tr>
+<td align="center" valign="middle">
+<img src="https://perit.ai/logo-mark.png" height="46" alt="Perit.ai logo"/>
+</td>
+<td align="left" valign="middle">
+
+### 🟢 `currently @` **[Perit.ai](https://perit.ai)**
+<sub>Software Development Engineer · 2 months in · onboarded, ramped, already shipping to prod</sub>
+
+</td>
+</tr>
+</table>
+
+[![Perit.ai](https://img.shields.io/badge/Perit.ai-SDE-6366f1?style=for-the-badge&logoColor=white)](https://perit.ai)
+![Status](https://img.shields.io/badge/status-actively_shipping-00d26a?style=for-the-badge)
+![Tenure](https://img.shields.io/badge/tenure-2_months-f59e0b?style=for-the-badge)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=6366F1&center=true&vCenter=true&width=700&lines=Building+systems+that+scale.;Schema+to+deployment%2C+solo.;AI+as+a+force+multiplier%2C+never+a+crutch.;Not+just+code.+Products.;2+months+into+Perit.ai+%E2%80%94+still+shipping.)](https://git.io/typing-svg)
 
-![Profile Views](https://komarev.com/ghpvc/?username=YASHGUPTA-007&color=6366f1&style=flat-square&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/YASHGUPTA-007?color=6366f1&style=flat-square&label=FOLLOWERS)
+![Profile Views](https://komarev.com/ghpvc/?username=YASHGUPTA-007&color=6366f1&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/YASHGUPTA-007?color=6366f1&style=for-the-badge&label=FOLLOWERS)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,100:0F0C29&height=3&width=100%" width="100%"/>
 
 </div>
 
@@ -76,7 +89,7 @@ const yash = {
 ```
 2026 ────────────────────────────────────────────────────────▶ NOW
  │
- ├─ Oct  ▸ Joined Perit.ai as SDE — ramping on new codebase/stack
+ ├─ Oct  ▸ 🟢 Joined Perit.ai as SDE — ramping on new codebase/stack
  │         Currently 2 months in · adapting fast, shipping early wins
  │
  ├─ Aug  ▸ Wrapped 1-year internship @ Botmartz AI Solutions
@@ -87,6 +100,25 @@ const yash = {
  │
  └─ 2026 ▸ B.Tech CS Graduate — ITM University, Gwalior (SGPA 8.57 ↑)
 ```
+
+<div align="center">
+<table>
+<tr><td align="center">
+
+```bash
+yash@career:~$ whoami --current
+> loading employer.............. [OK]
+```
+<img src="https://perit.ai/logo-mark.png" height="28"/> <b>Perit.ai</b> · Software Development Engineer
+```bash
+> tenure.......................  2 months
+> status........................ ramped ✓ shipping ✓
+> mindset........................ "treat it as Tuesday" 🚀
+```
+
+</td></tr>
+</table>
+</div>
 
 <sub>Currently: ramping at **Perit.ai**, shipping first production changes, learning the stack at full speed — same "treat it as Tuesday" grit from day one.</sub>
 
