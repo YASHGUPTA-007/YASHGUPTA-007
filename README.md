@@ -9,7 +9,7 @@
    ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝    ╚═════╝  ╚═════╝ ╚═╝        ╚═╝   ╚═╝  ╚═╝
 ```
 
-**`Full-Stack Engineer · AI Systems Builder · Shipped to Production`**
+**`SDE @ Perit.ai · Full-Stack Engineer · AI Systems Builder · Shipped to Production`**
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=6366F1&center=true&vCenter=true&width=600&lines=Building+systems+that+scale.;Schema+to+deployment%2C+solo.;AI+as+a+force+multiplier.;Not+just+code.+Products.)](https://git.io/typing-svg)
 
@@ -38,7 +38,8 @@
 
 ```ts
 const yash = {
-  role:       "Full Stack Developer @ Botmartz IT",
+  role:       "SDE @ Perit.ai",
+  experience: "2 months in · ex Full Stack Dev @ Botmartz IT",
   education:  "B.Tech CS · ITM University, Gwalior",
   cgpa:       7.5,  // current SGPA: 8.57 ↑
   stack:      ["Next.js", "TypeScript", "Node.js",
